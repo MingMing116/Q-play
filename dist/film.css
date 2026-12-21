@@ -1,0 +1,103 @@
+@font-face {
+  font-family:"QPlay Caption";
+  src:url("fonts/qplay-caption.woff2?v=3") format("woff2");
+  font-weight:400; font-style:normal; font-display:swap;
+}
+.q-film { min-width:0; color:var(--ink) }
+.q-film-player {
+  display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:contain;
+  background:#151a3e;
+}
+.q-film-embed {
+  container-type:inline-size; overflow:hidden; border-radius:.75rem; background:#181d38;
+}
+.q-film-player::cue {
+  color:#fff; background:rgba(9,13,27,.93);
+  font-family:"QPlay Caption",sans-serif; font-weight:400; line-height:1.3;
+  font-size:16px; font-size:clamp(14px,3.6cqi,22px);
+}
+.q-film-player:fullscreen::cue { font-size:clamp(16px,3.2vmin,46px) }
+.q-film-label {
+  display:flex; align-items:center; gap:.54rem; margin:0 0 .72rem;
+  color:var(--blue-dark); font-size:.89rem; font-weight:700; line-height:1.4;
+}
+.q-film-label::before { content:""; width:1.3rem; height:2px; background:#c66d58; flex:0 0 auto }
+.q-film-intro {
+  display:grid; grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr); align-items:center;
+  gap:clamp(1.5rem,4vw,4rem); margin-top:clamp(1.6rem,2.65vw,2.65rem);
+  padding:clamp(1.25rem,2.6vw,2.6rem); border:1px solid var(--line); border-radius:1.12rem;
+  background:linear-gradient(110deg,#f1f2ff 0%,#fafaff 50%,#fff 90%);
+}
+.q-film-intro-copy { max-width:32rem }
+.q-film-screen { min-width:0 }
+.q-film-intro h2 {
+  margin:0; color:#1b2042; font-size:clamp(1.75rem,3.05vw,3rem);
+  font-weight:755; line-height:1.2; letter-spacing:-.063em; text-wrap:balance;
+}
+.q-film-intro-copy > p:not(.q-film-label) {
+  margin:.9rem 0 .55rem; max-width:31rem; font-size:clamp(1rem,1.1vw,1.12rem); color:var(--muted); line-height:1.7;
+}
+.q-film-intro-copy .text-link { min-height:44px; display:inline-flex; align-items:center }
+.q-film-lab figcaption { margin-bottom:.75rem }
+.q-film-lab .q-film-label { margin-bottom:.2rem }
+.q-film-goal { margin:0; color:var(--muted); font-size:1rem; line-height:1.55; word-break:keep-all; overflow-wrap:anywhere }
+.q-film-lab { margin:0; grid-area:image; align-self:center }
+@media (max-width:920px) {
+  .q-film-lab { max-width:42rem; width:100%; justify-self:start }
+}
+@media (max-width:760px) {
+  .q-film-intro { grid-template-columns:1fr; gap:.7rem }
+  .q-film-intro-copy { max-width:none }
+  .q-film-intro-copy > p:not(.q-film-label) { margin:.55rem 0 .12rem }
+}
+@media (max-width:420px) {
+  .q-film-intro { padding:1rem }
+  .q-film-embed { border-radius:.6rem }
+}
+@media (max-width:390px) {
+  .q-film-intro,.scenario-panel:has(> .q-film-lab) { padding-inline:6px }
+  .q-film-intro-copy { margin-inline:calc(1rem - 6px) }
+  .scenario-panel:has(> .q-film-lab) > :is(.scenario-copy,.scenario-start),
+  .q-film-lab > figcaption { margin-inline:calc(.95rem - 6px) }
+}
+
+/* Playback controls sit just outside the 16:9 image so the lower part of the
+   video is always available to its native timed captions. */
+.q-film-seek {
+  display:flex; align-items:center; gap:.25rem; padding:.18rem .47rem;
+  color:#f4f5ff; background:#1b203a; box-shadow:inset 0 1px 0 rgba(199,205,255,.16);
+}
+.q-film-seek[hidden],.q-film-seek button[hidden],.q-film-error[hidden] { display:none }
+.q-film-seek button {
+  display:inline-flex; align-items:center; justify-content:center; min-height:42px; min-width:38px;
+  padding:0 .34rem; border:0; border-radius:.45rem; color:inherit; background:transparent;
+  font:inherit; font-size:.85rem; font-weight:650; white-space:nowrap;
+}
+.q-film-seek button:hover { background:#363d5a }
+.q-film-seek button:active { background:#464f71 }
+.q-film-seek :focus-visible { outline:2px solid #bdc8ff; outline-offset:-2px }
+.q-film-seek .q-film-play { color:#d8dcff }
+.q-film-icon { display:block; width:20px; height:20px; pointer-events:none }
+.q-film-play:not(.is-playing) .q-icon-pause,.q-film-play.is-playing .q-icon-play,
+.q-film-sound[aria-pressed="false"] .q-icon-muted,.q-film-sound[aria-pressed="true"] .q-icon-sound { display:none }
+.q-film-jumps,.q-film-options,.q-film-timeline { display:flex; align-items:center; min-width:0 }
+.q-film-jumps,.q-film-options { gap:.06rem }
+.q-film-timeline { flex:1; gap:.55rem; margin-inline:.28rem }
+.q-film-range {
+  flex:1; width:100%; min-width:0; height:36px; margin:0; padding:0;
+  accent-color:#b6bcff; color-scheme:dark; cursor:pointer; touch-action:pan-y;
+}
+.q-film-position { font-size:.79rem; font-variant-numeric:tabular-nums; color:#dce0f7; white-space:nowrap }
+.q-film-seek[aria-busy="true"] .q-film-position { color:#b6bcff }
+.q-film-cc span { padding:.03rem .3rem .08rem; border:1px solid #7c839e; border-radius:.25rem; font-size:.76rem }
+.q-film-cc[aria-pressed="true"] span { border-color:#b9c1fe; color:#1d284c; background:#c3caff }
+.q-film-error { margin:0; padding:.6rem .85rem; background:#f4f5fc; color:#414a66; font-size:.9rem; line-height:1.5 }
+.q-film-error a { color:var(--blue-dark); text-decoration:underline }
+
+@container (max-width:410px) {
+  .q-film-seek { display:grid; grid-template-columns:auto 1fr auto; gap:0 .18rem; padding:.05rem .46rem .22rem }
+  .q-film-timeline { grid-row:1; grid-column:1 / -1; gap:.6rem; margin-inline:.35rem }
+  .q-film-play,.q-film-jumps,.q-film-options { grid-row:2 }
+  .q-film-range { height:27px }
+  .q-film-seek button { min-width:clamp(32px,12.5cqi,44px); min-height:42px }
+}

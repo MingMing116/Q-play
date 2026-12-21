@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171b40">
+  <meta name="description" content="두 오븐에 빵을 나눠 굽고, 같은 15분 배치를 찾는 양자 회로에서 읽는 시점을 바꿔 보세요. 양자 감식반, 그림으로 배우는 양자 개념 10장과 생활·연구 속 양자를 비교하는 실험 12개가 이어집니다.">
+  <title>Q-play · 양자 체험실</title>
+  <link rel="stylesheet" href="style.css?v=83c3151bbb6d">
+  <link rel="stylesheet" href="film.css?v=2e40f75b7576">
+  <link rel="stylesheet" href="everyday.css?v=0ce39a02b270">
+  <link rel="stylesheet" href="polar-channel.css?v=aae49afe0794">
+  <link rel="stylesheet" href="learn.css?v=706e14abc35e">
+  <link rel="stylesheet" href="tutor.css?v=64af19b79af8">
+  <link rel="stylesheet" href="forensics-home.css?v=f5f0f32f6a1c">
+  <link rel="stylesheet" href="forensics.css?v=967145a7d2ff">
+  <link rel="stylesheet" href="bakery.css?v=bad03b6422ef">
+  <link rel="stylesheet" href="bakery-lab.css?v=90bbcb373225">
+  <link rel="stylesheet" href="bakery-paths.css?v=5d35d37e4e6a">
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="mast">
+    <div class="wrap mast-in">
+      <a class="brand" href="#home" aria-label="Q-play 양자 체험실 홈">
+        <span class="orbit-mark" aria-hidden="true"></span>
+        <b>Q-play</b><span class="brand-line"></span><span class="brand-sub">양자 체험실</span>
+      </a>
+      <nav class="top-nav" aria-label="주 메뉴">
+        <a href="#home" data-nav="missions">3D 체험</a>
+        <a href="#experiments" data-nav="home">체험 목록</a>
+        <a href="#learn" data-nav="learn">개념 학습</a>
+        <a href="#notes" data-nav="notes">연구 노트</a>
+        <a href="#guide" data-nav="guide">이용 안내</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <section id="home-view" aria-label="양자 체험실">
+      <div class="case-cover">
+        <img class="case-cover-art" src="bakery-cover.webp" width="1672" height="941" alt="" fetchpriority="high">
+        <div class="case-cover-copy">
+          <p class="case-format"><span aria-hidden="true"></span>입문 · 3D 조합 최적화</p>
+          <h1 tabindex="-1">오븐 두 대,<br>빵집을 열어라</h1>
+          <p class="case-brief">빵 다섯 개를 나눠 가장 빠른 배치를 찾아보세요. <br>양자 회로를 읽는 시점을 바꾸면 그 배치가 더 자주 나올까요?</p>
+          <a class="case-entry" href="#bakery">체험 시작하기</a>
+        </div>
+      </div>
+      <a class="case-next" href="#forensics">
+        <img src="forensics-hero.webp" width="1672" height="941" alt="" loading="lazy">
+        <span class="case-next-copy"><small>심화 · 3D 추리</small><strong>양자 감식반</strong><span>같아 보이는 두 상자, 어느 방향에서 재야 구별할 수 있을까요?</span></span>
+        <span class="case-next-action">감식실 입장</span>
+      </a>
+      <nav class="home-shortcuts" aria-label="다른 방식으로 시작하기">
+        <a href="#intro"><i class="shortcut-film" aria-hidden="true"></i>입문 영상 보기</a>
+        <a href="#learn" data-learning-overview>개념 학습 10장 보기</a>
+        <a href="#experiments">실험 12개 둘러보기</a>
+      </nav>
+
+      <div id="intro"></div>
+
+      <section id="experiments" class="gallery" aria-labelledby="gallery-title">
+        <div class="gallery-head">
+          <h2 id="gallery-title">모든 실험</h2>
+          <div class="progress-widget" aria-live="polite"><span class="progress-dot" aria-hidden="true"></span><span>체험 완료 <b id="progress-count">0 / 12</b></span></div>
+        </div>
+        <p class="gallery-hint">빛을 골라 쓰는 생활 기기부터 벼의 빈 유전형을 복원하는 계산까지, 궁금한 비교를 골라 보세요. <a class="text-link" href="#guide">이용 안내</a></p>
+        <div class="filters" id="filters" aria-label="실험 분야" role="group"></div>
+        <div class="cards" id="cards"></div>
+      </section>
+    </section>
+
+    <section id="learn" class="sub-view learn-static" aria-label="양자 개념 학습">
+      <!-- qplay:learning-start -->
+<header class="learn-catalogue-head">
+        <h1 id="learn-static-title" class="info-title" tabindex="-1">양자 개념 학습 <span>전체 10장</span></h1>
+        <p>기초부터 순서대로 읽거나, 궁금한 질문을 골라 보세요.</p>
+      </header>
+      <nav class="learn-catalogue" aria-label="개념 학습 전체 목차"><section class="learn-group"><h2>기초<small>4장</small></h2><ol><li><a href="#learn/qubit">
+          <span class="learn-number">01장</span>
+          <span class="learn-entry"><strong>큐비트와 측정</strong><span>큐비트 하나에는 어떤 정보가 담길까요?</span></span>
+        </a></li><li><a href="#learn/shots">
+          <span class="learn-number">02장</span>
+          <span class="learn-entry"><strong>측정 횟수와 드문 결과</strong><span>같은 상태를 여러 번 준비해서 재는 이유는 뭘까요?</span></span>
+        </a></li><li><a href="#learn/superposition">
+          <span class="learn-number">03장</span>
+          <span class="learn-entry"><strong>중첩과 혼합</strong><span>같은 반반을 만드는 두 준비법은 어떻게 다를까요?</span></span>
+        </a></li><li><a href="#learn/interference">
+          <span class="learn-number">04장</span>
+          <span class="learn-entry"><strong>위상과 간섭</strong><span>두 가능성이 만나면 왜 검출 횟수가 달라질까요?</span></span>
+        </a></li></ol></section><section class="learn-group"><h2>응용<small>3장</small></h2><ol><li><a href="#learn/basis">
+          <span class="learn-number">05장</span>
+          <span class="learn-entry"><strong>측정 기준 고르기</strong><span>같은 상태인데 측정 방향을 바꾸면 어떻게 될까요?</span></span>
+        </a></li><li><a href="#learn/entanglement">
+          <span class="learn-number">06장</span>
+          <span class="learn-entry"><strong>두 큐비트의 얽힘</strong><span>한 쌍이 공유하는 양자 상태란 무엇일까요?</span></span>
+        </a></li><li><a href="#learn/search">
+          <span class="learn-number">07장</span>
+          <span class="learn-entry"><strong>그로버 탐색</strong><span>조건에 맞는 후보를 어떻게 더 자주 읽을까요?</span></span>
+        </a></li></ol></section><section class="learn-group"><h2>심화<small>3장</small></h2><ol><li><a href="#learn/optimization">
+          <span class="learn-number">08장</span>
+          <span class="learn-entry"><strong>조합 최적화와 QAOA</strong><span>후보가 많을 때 좋은 조합은 어떻게 찾을까요?</span></span>
+        </a></li><li><a href="#learn/kernel">
+          <span class="learn-number">09장</span>
+          <span class="learn-entry"><strong>양자 커널과 예측</strong><span>두 데이터를 양자 상태로 바꾸면 어떻게 비교할까요?</span></span>
+        </a></li><li><a href="#learn/noise">
+          <span class="learn-number">10장</span>
+          <span class="learn-entry"><strong>실제 장치의 측정 오류</strong><span>많이 재면 잘못 읽는 문제도 사라질까요?</span></span>
+        </a></li></ol></section></nav><article class="learn-article" id="learn/qubit" data-lesson="qubit" aria-labelledby="read-title-qubit">
+        <header class="learn-head"><p class="learn-meta"><span>기초</span><span>1 / 10장</span><span>큐비트와 측정</span></p>
+          <h2 id="read-title-qubit" class="info-title" tabindex="-1">큐비트 하나에는 어떤 정보가 담길까요?</h2><p class="learn-deck">큐비트는 양자 정보를 나타내는 기본 단위입니다. 빛의 두 편광이나 전자의 두 스핀 상태처럼, 구별할 수 있는 두 상태를 정해 0과 1이라는 이름을 붙입니다.</p></header>
+        <section class="learn-prose"><h3>결과를 남기는 순간</h3><p>0으로 준비한 큐비트를 0과 1을 구별하는 기준으로 읽으면 이상적인 장치에서는 늘 0입니다. 준비 방법을 바꾸면 두 결과가 모두 가능해집니다. 측정 한 번은 둘 중 한 값만 남기고, 그 값 하나로 준비 방법을 알아낼 수는 없습니다.</p></section><figure class="learn-visual">
+      <picture>
+        <source media="(max-width: 480px)" srcset="learn-qubit-small.webp" width="900" height="561">
+        <img src="learn-qubit.webp" width="1290" height="636" alt="0으로 준비한 큐비트가 H 게이트를 지나 측정기에 들어갑니다. 한 번 읽은 결과는 1이고, 여덟 번을 새로 준비한 기록 예는 10010111입니다." loading="lazy" decoding="async">
+      </picture>
+      <figcaption><strong>한 번의 측정이 남기는 기록</strong><p>H는 하다마드 게이트입니다. 위에서는 측정 한 번으로 1을 얻었습니다. 아래의 여덟 자리는 같은 준비와 측정을 여덟 번 반복해 얻을 수 있는 한 예입니다.</p></figcaption>
+    </figure><section class="learn-prose"><h3>준비와 측정 사이에 있는 것</h3><p>양자 게이트는 큐비트의 상태를 바꾸는 조작입니다. 0을 준비하고 하다마드라는 게이트를 한 번 적용하면, 같은 기준에서 0과 1이 각각 절반의 확률로 나옵니다. 준비부터 게이트와 측정까지의 순서를 그린 것이 양자 회로입니다.</p></section><section class="learn-prose"><h3>큐비트 수와 한 번에 얻는 기록</h3><p>큐비트 두 개를 각각 읽으면 00, 01, 10, 11 중 한 줄이 기록됩니다. 큐비트가 늘면 가능한 기록의 종류가 늘어납니다. 어떤 기록이 얼마나 자주 나오는지는 여러 큐비트를 함께 어떻게 준비했는지에 달려 있습니다.</p></section>
+        <div class="learn-example"><table><caption>기본 기준에서 모두 측정했을 때</caption><thead><tr><th scope="col">큐비트 수</th><th scope="col">가능한 기록 수</th><th scope="col">한 번의 기록 예</th></tr></thead>
+          <tbody><tr><th scope="row">1개</th><td>2가지</td><td>0</td></tr><tr><th scope="row">2개</th><td>4가지</td><td>01</td></tr><tr><th scope="row">3개</th><td>8가지</td><td>110</td></tr></tbody></table></div>
+        <section class="learn-check"><h3>스스로 확인하기</h3><p>반반으로 준비한 큐비트에서 20회 중 9회가 0이었습니다. 0의 이론 확률이 바뀌었을까요?</p><details><summary>해설 보기</summary><p>관측한 비율은 20번 중 9번, 즉 45%입니다. 준비와 측정 방법이 같다면 이론 확률은 여전히 50%입니다. 다음 20번에서는 다른 비율이 나올 수 있습니다.</p></details></section>
+        <details class="ref-notes learn-notes"><summary>참고사항 · 수식과 출처</summary><p>순수한 한 큐비트의 상태를 |ψ⟩ = α|0⟩ + β|1⟩로 씁니다. |α|²와 |β|²가 이 기준에서 각 결과가 나올 확률이고 둘의 합은 1입니다.</p><a class="source-link" href="https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information" target="_blank" rel="noopener noreferrer">IBM Quantum Learning · 한 큐비트의 상태와 측정</a></details>
+        <aside class="learn-to-lab" aria-label="관련 체험"><h3>이 개념을 체험하려면</h3><p>큐비트 수에 따라 한 번에 얻는 기록의 길이를 확인할 수 있습니다.</p><div><span class="learn-lab-name">1~4큐비트 실험대</span></div></aside>
+        <nav class="learn-pages" aria-label="학습 글 이동"><a class="learn-neighbor" href="#learn/shots"><span>다음 글</span><strong>측정 횟수와 드문 결과</strong></a></nav>
+        <a href="#learn" class="text-link">전체 목차로</a>
+      </article>
+<article class="learn-article" id="learn/shots" data-lesson="shots" aria-labelledby="read-title-shots">
+        <header class="learn-head"><p class="learn-meta"><span>기초</span><span>2 / 10장</span><span>측정 횟수와 드문 결과</span></p>
+          <h2 id="read-title-shots" class="info-title" tabindex="-1">같은 상태를 여러 번 준비해서 재는 이유는 뭘까요?</h2><p class="learn-deck">측정 한 번은 사건 하나를 기록합니다. 같은 조건에서 준비와 측정을 여러 번 반복하면 특정 결과가 나올 확률을 관측 비율로 추정할 수 있습니다. 회로를 한 번 실행해 기록 하나를 얻는 일을 샷(shot)이라고 합니다.</p></header>
+        <section class="learn-prose"><h3>관측 비율은 얼마나 흔들릴까요?</h3><p>확률이 절반인 결과도 스무 번 중 꼭 열 번 나오지는 않습니다. 서로 독립인 시행에서 측정 횟수를 네 배로 늘리면, 여러 차례 실험했을 때 관측 비율이 흩어지는 폭은 보통 절반으로 줄어듭니다. 특정한 한 묶음의 비율은 잠시 참값에서 더 멀어질 수도 있습니다.</p></section><figure class="learn-visual">
+      <picture>
+        <source media="(max-width: 480px)" srcset="learn-shots-small.webp" width="900" height="729">
+        <img src="learn-shots.webp" width="1290" height="654" alt="결과 확률이 50%인 독립 시행에서 관측 비율의 표준편차는 25회일 때 10%포인트, 100회일 때 5%포인트, 400회일 때 2.5%포인트입니다." loading="lazy" decoding="async">
+      </picture>
+      <figcaption><strong>반복을 늘리면 관측 비율의 흔들림이 줄어요</strong><p>이론 확률 50%를 중심으로 관측 비율의 표준편차 한 배를 양옆에 표시했습니다. 실험을 네 배로 늘릴 때마다 막대의 폭이 절반이 됩니다. 실제 비율은 표시된 범위를 벗어날 수도 있습니다.</p></figcaption>
+    </figure><section class="learn-prose"><h3>보기 드문 결과를 찾는 경우</h3><p>어떤 결과가 100번 중 한 번꼴로 나온다고 해 봅시다. 100번을 재면 나온 횟수의 평균은 1이지만, 한 번도 못 볼 확률도 약 37%입니다. 독립적으로 새로 준비한다면 직전 기록이 다음 한 번의 확률을 바꾸지 않습니다.</p></section><section class="learn-prose"><h3>무엇을 반복하는지 먼저 정해요</h3><p>첫 측정이 큐비트의 상태를 바꿀 수 있습니다. 같은 큐비트를 준비 없이 연달아 읽는 일과, 같은 상태를 매번 새로 만들어 읽는 일은 서로 다른 질문에 답합니다. 준비 과정이나 장치의 특성이 시간에 따라 바뀌는지도 살펴야 합니다.</p></section>
+        <div class="learn-example"><table><caption>매번 독립적으로 확률 1%인 사건을 관측할 때</caption><thead><tr><th scope="col">측정 횟수</th><th scope="col">한 번도 보지 못할 확률</th></tr></thead>
+          <tbody><tr><th scope="row">10회</th><td>약 90.4%</td></tr><tr><th scope="row">100회</th><td>약 36.6%</td></tr><tr><th scope="row">300회</th><td>약 4.9%</td></tr></tbody></table></div>
+        <section class="learn-check"><h3>스스로 확인하기</h3><p>확률이 1%인 결과가 앞선 100번 동안 한 번도 나오지 않았습니다. 독립적인 다음 한 번에서 확률은 얼마일까요?</p><details><summary>해설 보기</summary><p>다음 한 번에서도 1%입니다. 앞선 100번의 기록은 이미 끝났습니다. 처음부터 독립적인 시행을 더 많이 계획하면 그 전체에서 적어도 한 번 관측할 가능성이 커집니다.</p></details></section>
+        <details class="ref-notes learn-notes"><summary>참고사항 · 수식과 출처</summary><p>고정된 확률 p를 독립적으로 n번 관측할 때 빈도 추정치의 표준편차는 √[p(1 − p)/n]입니다. 한 번도 관측하지 못할 확률은 (1 − p)ⁿ입니다.</p><a class="source-link" href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda366i.htm" target="_blank" rel="noopener noreferrer">NIST 통계 핸드북 · 반복 시행과 이항분포</a></details>
+        <aside class="learn-to-lab" aria-label="관련 체험"><h3>이 개념을 체험하려면</h3><p>같은 준비에서 측정 횟수를 바꾸며 관측 비율의 흔들림을 볼 수 있습니다.</p><div><span class="learn-lab-name">1~4큐비트 실험대</span></div></aside>
+        <nav class="learn-pages" aria-label="학습 글 이동"><a class="learn-neighbor" href="#learn/qubit"><span>이전 글</span><strong>큐비트와 측정</strong></a><a class="learn-neighbor" href="#learn/superposition"><span>다음 글</span><strong>중첩과 혼합</strong></a></nav>
+        <a href="#learn" class="text-link">전체 목차로</a>
+      </article>
+<article class="learn-article" id="learn/superposition" data-lesson="superposition" aria-labelledby="read-title-superposition">
+        <header class="learn-head"><p class="learn-meta"><span>기초</span><span>3 / 10장</span><span>중첩과 혼합</span></p>
+          <h2 id="read-title-superposition" class="info-title" tabindex="-1">같은 반반을 만드는 두 준비법은 어떻게 다를까요?</h2><p class="learn-deck">한 큐비트의 상태에는 0과 1로 읽힐 두 가능성이 함께 담길 수 있습니다. 한 상태 안에서 두 가능성 사이의 관계까지 유지되는 것이 중첩입니다. 매번 서로 다른 상태 중 하나를 무작위로 준비하면 그 모음을 혼합 상태로 나타냅니다.</p></header>
+        <section class="learn-prose"><h3>같은 확률표가 숨기는 것</h3><p>예를 들어 매번 같은 플러스 상태를 준비할 수도 있고, 매번 무작위로 0 또는 1 상태를 골라 준비할 수도 있습니다. 0과 1을 구별하는 기준으로만 읽으면 두 방법 모두 반반입니다. 플러스 상태에서는 두 성분의 상대적인 위상이 일정하여, 뒤이은 조작에서 두 성분이 서로 간섭할 수 있습니다.</p></section><figure class="learn-visual">
+      <picture>
+        <source media="(max-width: 480px)" srcset="learn-superposition-small.webp" width="900" height="1608">
+        <img src="learn-superposition.webp" width="1290" height="654" alt="0과 1의 균등 혼합과 플러스 상태의 측정 확률을 나란히 그린 그림입니다. 하다마드 게이트 뒤에는 혼합에서 0과 1이 반반이고, 플러스 상태에서는 0이 100%입니다." loading="lazy" decoding="async">
+      </picture>
+      <figcaption><strong>측정 전에 같은 하다마드 게이트를 적용하면</strong><p>두 준비법은 Z 기준에서 같은 확률을 보입니다. 하다마드 뒤에 같은 기준으로 읽으면 균등 혼합은 그대로 반반인 반면, 플러스 상태에서는 0만 나옵니다.</p></figcaption>
+    </figure><section class="learn-prose"><h3>두 준비법을 구별하는 측정</h3><p>하다마드 게이트는 플러스 상태를 0으로 바꿉니다. 똑같은 게이트를 0과 1의 균등 혼합에 적용하면 측정값은 여전히 반반입니다. 따라서 측정 앞에 어떤 조작을 두는지에 따라, 처음에는 같아 보이던 두 준비법이 다른 분포를 만듭니다.</p></section><section class="learn-prose"><h3>어느 기준에서 중첩인지 살펴봐요</h3><p>플러스 상태는 0과 1을 기준으로 쓰면 두 성분의 중첩입니다. 플러스와 마이너스를 직접 구별하는 기준을 고르면 그중 한 상태가 됩니다. 그래서 중첩을 이야기할 때에는 기준도 함께 말합니다.</p></section>
+        <div class="learn-example"><table><caption>두 준비법으로 얻는 결과 0의 이론 확률</caption><thead><tr><th scope="col">준비한 상태</th><th scope="col">바로 읽기</th><th scope="col">하다마드 뒤 읽기</th></tr></thead>
+          <tbody><tr><th scope="row">0과 1의 균등 혼합</th><td>50%</td><td>50%</td></tr><tr><th scope="row">플러스 상태</th><td>50%</td><td>100%</td></tr></tbody></table></div>
+        <section class="learn-check"><h3>스스로 확인하기</h3><p>0과 1을 같은 확률로 섞은 상태와 플러스 상태가 있습니다. 두 상태에 하다마드 게이트를 적용한 뒤 0과 1로 읽으면 어떻게 다를까요?</p><details><summary>해설 보기</summary><p>이상적인 장치에서 플러스 상태는 항상 0으로 읽힙니다. 0과 1을 균등하게 섞은 상태는 같은 게이트를 거쳐도 0과 1이 반반입니다. 한 번의 결과 0은 양쪽에서 모두 나올 수 있습니다.</p></details></section>
+        <details class="ref-notes learn-notes"><summary>참고사항 · 수식과 출처</summary><p>|+⟩ = (|0⟩ + |1⟩)/√2입니다. 0과 1의 균등 혼합은 밀도 행렬 ρ = (|0⟩⟨0| + |1⟩⟨1|)/2로 씁니다. 다른 비율이나 다른 상태를 사용한 혼합에서는 간섭이 일부 남을 수도 있습니다.</p><a class="source-link" href="https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/density-matrix-basics" target="_blank" rel="noopener noreferrer">IBM Quantum Learning · 순수 상태와 확률적 혼합</a></details>
+        <aside class="learn-to-lab" aria-label="관련 체험"><h3>이 개념을 체험하려면</h3><p>준비한 상태에 조작을 한 번 더 적용했을 때 관측 비율이 어떻게 바뀌는지 볼 수 있습니다.</p><div><span class="learn-lab-name">1~4큐비트 실험대</span></div></aside>
+        <nav class="learn-pages" aria-label="학습 글 이동"><a class="learn-neighbor" href="#learn/shots"><span>이전 글</span><strong>측정 횟수와 드문 결과</strong></a><a class="learn-neighbor" href="#learn/interference"><span>다음 글</span><strong>위상과 간섭</strong></a></nav>
+        <a href="#learn" class="text-link">전체 목차로</a>
+      </article>
+<article class="learn-article" id="learn/interference" data-lesson="interference" aria-labelledby="read-title-interference">
+        <header class="learn-head"><p class="learn-meta"><span>기초</span><span>4 / 10장</span><span>위상과 간섭</span></p>
+          <h2 id="read-title-interference" class="info-title" tabindex="-1">두 가능성이 만나면 왜 검출 횟수가 달라질까요?</h2><p class="learn-deck">양자역학에서는 같은 결과로 이어지는 여러 가능성을 진폭으로 나타냅니다. 진폭은 크기와 위상을 가진 양입니다. 구별할 수 없는 두 경로의 진폭을 합칠 때, 서로의 위상에 따라 보강하거나 상쇄하는 현상이 간섭입니다.</p></header>
+        <section class="learn-prose"><h3>화살표 두 개로 보는 위상</h3><p>각 진폭을 화살표 하나라고 생각해 보세요. 길이는 크기이고 방향은 위상입니다. 두 화살표의 방향이 비슷하면 합이 길어지고, 크기가 같은 두 화살표가 정반대로 향하면 합은 0이 됩니다. 한 결과를 관측할 확률은 이 합의 길이를 제곱해 얻습니다.</p></section><figure class="learn-visual">
+      <picture>
+        <source media="(max-width: 480px)" srcset="learn-interference-small.webp" width="900" height="1557">
+        <img src="learn-interference.webp" width="1290" height="660" alt="손실 없는 균형 간섭계의 한 검출기에 이르는 진폭 두 개를 화살표로 표시했습니다. 두 화살표가 같은 방향일 때 검출 확률은 100%이고, 정반대 방향이면 0%입니다." loading="lazy" decoding="async">
+      </picture>
+      <figcaption><strong>한 검출기에 이르는 두 경로의 진폭</strong><p>두 경로에서 같은 크기의 진폭이 들어오는 균형 간섭계입니다. 이 출력에서 두 기여의 위상이 같으면 보강되고, 180도 차이가 나면 상쇄됩니다.</p></figcaption>
+    </figure><section class="learn-prose"><h3>한 번에 하나씩 보내도 보이는 무늬</h3><p>이상적인 간섭계는 빛이 갈 수 있는 두 경로를 나누고 다시 합칩니다. 경로 길이를 조금 바꾸면 위상차가 달라져 한 검출기가 밝아지는 동안 다른 검출기는 어두워집니다. 광자를 하나씩 보내면 한 사건마다 한 곳에서 검출되지만, 기록을 모으면 두 검출기의 비율이 달라집니다.</p></section><section class="learn-prose"><h3>어느 길로 갔는지 알 수 있다면</h3><p>두 경로가 환경이나 측정기에 서로 구별되는 흔적을 남기면, 그 흔적을 따로 구분하지 않고 센 검출 횟수에서는 간섭이 약해질 수 있습니다. 두 경로의 흔적을 완전히 구별할 수 있으면 이 간섭무늬가 사라집니다.</p></section>
+        <div class="learn-example"><table><caption>손실 없는 균형 간섭계의 두 출력 예시</caption><thead><tr><th scope="col">한 출력에서 두 경로의 관계</th><th scope="col">그 출력의 검출 확률</th><th scope="col">다른 출력</th></tr></thead>
+          <tbody><tr><th scope="row">같은 방향으로 보강</th><td>100%</td><td>0%</td></tr><tr><th scope="row">정반대 방향으로 상쇄</th><td>0%</td><td>100%</td></tr></tbody></table></div>
+        <section class="learn-check"><h3>스스로 확인하기</h3><p>한 검출기로 가는 두 경로의 진폭 크기가 같고 위상이 정반대입니다. 이 검출기에서 광자가 관측될까요?</p><details><summary>해설 보기</summary><p>두 경로만 있고 다른 흔적이나 잡음이 없는 이상적인 조건에서는 확률이 0입니다. 두 진폭을 더한 값이 0이기 때문입니다. 손실 없는 두 출력 장치라면 광자는 다른 출력에서 검출됩니다.</p></details></section>
+        <details class="ref-notes learn-notes"><summary>참고사항 · 수식과 출처</summary><p>구별되지 않는 두 경로의 진폭이 a와 b일 때 해당 결과의 확률은 |a + b|²입니다. 두 진폭에 똑같이 더한 공통 위상은 이 확률을 바꾸지 않습니다.</p><a class="source-link" href="https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information" target="_blank" rel="noopener noreferrer">IBM Quantum Learning · 한 큐비트의 상태와 측정</a></details>
+        <aside class="learn-to-lab" aria-label="관련 체험"><h3>이 개념을 체험하려면</h3><p>큐비트의 상대 위상을 바꾸고 다시 합치면 측정 분포가 달라지는 모습을 볼 수 있습니다.</p><div><span class="learn-lab-name">1~4큐비트 실험대</span></div></aside>
+        <nav class="learn-pages" aria-label="학습 글 이동"><a class="learn-neighbor" href="#learn/superposition"><span>이전 글</span><strong>중첩과 혼합</strong></a><a class="learn-neighbor" href="#learn/basis"><span>다음 글</span><strong>측정 기준 고르기</strong></a></nav>
+        <a href="#learn" class="text-link">전체 목차로</a>
+      </article>
+<article class="learn-article" id="learn/basis" data-lesson="basis" aria-labelledby="read-title-basis">
+        <header class="learn-head"><p class="learn-meta"><span>응용</span><span>5 / 10장</span><span>측정 기준 고르기</span></p>
+          <h2 id="read-title-basis" class="info-title" tabindex="-1">같은 상태인데 측정 방향을 바꾸면 어떻게 될까요?</h2><p class="learn-deck">측정 기준은 장치가 확실히 구별할 수 있는 상태들의 집합입니다. 같은 상태를 준비해도 어떤 기준으로 구별하느냐에 따라 결과의 이름과 확률이 달라집니다.</p></header>
+        <section class="learn-prose"><h3>같은 상태에 서로 다른 질문을 해요</h3><p>한 큐비트의 Z 기준은 0과 1을 구별합니다. X 기준은 플러스와 마이너스를 구별합니다. 같은 플러스 상태를 매번 새로 만들어 Z 기준으로 읽으면 0과 1이 반반이고, X 기준으로 읽으면 늘 플러스입니다.</p></section><figure class="learn-visual">
+      <picture>
+        <source media="(max-width: 480px)" srcset="learn-basis-small.webp" width="900" height="705">
+        <img src="learn-basis.webp" width="1290" height="654" alt="플러스 상태로 준비한 큐비트를 Z 기준에서 읽으면 0 또는 1이 각각 50%입니다. 같은 상태를 새로 준비해 X 기준에서 읽으면 플러스가 100%입니다." loading="lazy" decoding="async">
+      </picture>
+      <figcaption><strong>하나의 준비법, 두 가지 측정 기준</strong><p>두 갈래는 별개의 실험입니다. 매번 플러스 상태를 새로 준비하고 Z 기준으로 묻거나 X 기준으로 묻습니다. 어느 기준을 고르느냐에 따라 가능한 답이 달라집니다.</p></figcaption>
+    </figure><section class="learn-prose"><h3>방향은 장치에서 무엇을 뜻할까요?</h3><p>빛의 편광에서는 수평·수직을 구별할 수도 있고, 그 축을 45도 돌려 두 대각선 편광을 구별할 수도 있습니다. 전자의 스핀에서는 선택한 축을 따라 두 값을 구별합니다. 각 장치에서 어떤 물리적 설정이 어느 기준에 해당하는지 먼저 정합니다.</p></section><section class="learn-prose"><h3>처음 상태를 비교하려면 새로 준비해요</h3><p>처음에 어떤 상태였는지 두 기준으로 비교하려면, 같은 방식으로 준비한 서로 다른 큐비트를 각 기준으로 측정합니다. 한 큐비트를 연달아 측정하면 두 번째 결과에는 첫 측정 뒤의 상태도 반영됩니다.</p></section>
+        <div class="learn-example"><table><caption>이상적인 한 큐비트에 적용한 두 측정 기준</caption><thead><tr><th scope="col">준비 상태</th><th scope="col">Z 기준에서 읽기</th><th scope="col">X 기준에서 읽기</th></tr></thead>
+          <tbody><tr><th scope="row">0</th><td>항상 0</td><td>플러스·마이너스 반반</td></tr><tr><th scope="row">플러스</th><td>0과 1 반반</td><td>항상 플러스</td></tr><tr><th scope="row">마이너스</th><td>0과 1 반반</td><td>항상 마이너스</td></tr></tbody></table></div>
+        <section class="learn-check"><h3>스스로 확인하기</h3><p>플러스로 준비한 큐비트를 기본 기준에서 읽어 1이 나왔습니다. 새로 준비한 플러스를 X 기준에서 읽으면 무엇이 나올까요?</p><details><summary>해설 보기</summary><p>이상적인 장치에서는 플러스입니다. 플러스는 X 기준의 두 상태 중 하나라서 확실히 구별됩니다. 첫 번째 큐비트의 Z 측정값은 새로 준비한 두 번째 큐비트의 결과에 영향을 주지 않습니다.</p></details></section>
+        <details class="ref-notes learn-notes"><summary>참고사항 · 수식과 출처</summary><p>Z 기준은 {|0⟩, |1⟩}, X 기준은 {|+⟩, |−⟩}입니다. |+⟩와 |−⟩에 하다마드를 적용하면 각각 |0⟩와 |1⟩이 되므로, Z 측정기 앞의 게이트로 X 측정을 구현할 수 있습니다.</p><a class="source-link" href="https://quantum.cloud.ibm.com/docs/en/qiskit/specify-observables-pauli" target="_blank" rel="noopener noreferrer">IBM Quantum · 측정 기준 바꾸기</a></details>
+        <aside class="learn-to-lab" aria-label="관련 체험"><h3>이 개념을 체험하려면</h3><p>측정 바로 앞의 게이트로 서로 다른 기준을 구현하는 예를 확인할 수 있습니다.</p><div><span class="learn-lab-name">1~4큐비트 실험대</span></div></aside>
+        <nav class="learn-pages" aria-label="학습 글 이동"><a class="learn-neighbor" href="#learn/interference"><span>이전 글</span><strong>위상과 간섭</strong></a><a class="learn-neighbor" href="#learn/entanglement"><span>다음 글</span><strong>두 큐비트의 얽힘</strong></a></nav>
+        <a href="#learn" class="text-link">전체 목차로</a>
+      </article>
+<article class="learn-article" id="learn/entanglement" data-lesson="entanglement" aria-labelledby="read-title-entanglement">
+        <header class="learn-head"><p class="learn-meta"><span>응용</span><span>6 / 10장</span><span>두 큐비트의 얽힘</span></p>
+          <h2 id="read-title-entanglement" class="info-title" tabindex="-1">한 쌍이 공유하는 양자 상태란 무엇일까요?</h2><p class="learn-deck">두 입자를 한 쌍으로 준비하면 각각의 측정값은 무작위처럼 보여도 두 값 사이에 일정한 관계가 나타날 수 있습니다. 각 입자에 따로 상태를 주거나 그런 준비법들을 섞어서는 쌍 전체를 설명할 수 없을 때, 두 입자가 얽혀 있다고 합니다.</p></header>
+        <section class="learn-prose"><h3>각자 읽은 기록과 짝지어 본 기록</h3><p>예를 들어 벨 상태의 한 종류에서는 두 사람이 각자의 큐비트를 Z 기준으로 읽으면 각자는 무작위처럼 보이는 0과 1을 받습니다. 나중에 같은 시행끼리 짝지어 보면 두 값은 항상 일치합니다. 매번 00이나 11을 반반 골라 준비해도 이 기준에서 같은 기록을 만듭니다.</p></section><figure class="learn-visual">
+      <picture>
+        <source media="(max-width: 480px)" srcset="learn-entanglement-small.webp" width="900" height="1491">
+        <img src="learn-entanglement.webp" width="1290" height="756" alt="두 측정값의 일치 확률을 비교한 막대그래프입니다. Z 기준에서는 벨 플러스 상태와 00·11의 균등 혼합이 모두 100%입니다. X 기준에서는 각각 100%와 50%입니다." loading="lazy" decoding="async">
+      </picture>
+      <figcaption><strong>두 큐비트의 결과가 일치할 확률</strong><p>두 큐비트를 모두 Z 기준으로 읽으면 두 준비법에서 측정값이 늘 일치합니다. 둘 다 X 기준으로 읽으면 벨 플러스 상태는 여전히 일치하지만, 00과 11을 균등하게 섞은 쌍은 절반만 일치합니다.</p></figcaption>
+    </figure><section class="learn-prose"><h3>기준을 함께 바꾸면 차이가 보여요</h3><p>같은 방식으로 새 쌍을 준비해 이번에는 두 사람 모두 X 기준으로 측정합니다. 앞의 벨 상태는 플러스끼리 또는 마이너스끼리 일치합니다. 00과 11을 섞은 경우에는 두 부호가 절반만 일치합니다. 어떤 기준에서 어떤 상관이 나타나는지가 두 준비법을 구별할 단서입니다.</p></section><section class="learn-prose"><h3>상관을 보려면 두 기록을 대조해요</h3><p>한 사람의 측정값만으로는 상대가 어떤 기준을 선택했는지 읽을 수 없습니다. 두 사람이 나중에 기준과 기록을 교환하여 같은 시행을 짝지을 때 상관을 확인할 수 있습니다.</p></section>
+        <div class="learn-example"><table><caption>두 사람이 같은 기준을 선택했을 때 결과가 일치할 이론 확률</caption><thead><tr><th scope="col">쌍의 준비 방법</th><th scope="col">둘 다 Z 기준</th><th scope="col">둘 다 X 기준</th></tr></thead>
+          <tbody><tr><th scope="row">00과 11 중 하나를 반반 선택</th><td>100%</td><td>50%</td></tr><tr><th scope="row">두 성분의 부호가 같은 벨 상태</th><td>100%</td><td>100%</td></tr></tbody></table></div>
+        <section class="learn-check"><h3>스스로 확인하기</h3><p>상태를 모르는 장치에서 00과 11만 관측했습니다. 이 기록만으로 얽힘을 확인할 수 있을까요?</p><details><summary>해설 보기</summary><p>00과 11 중 하나를 무작위로 골라 두 큐비트에 준비해도 같은 기록을 얻습니다. 따라서 이 한 기준의 기록만으로는 얽힘을 판정할 수 없습니다. 다른 기준에서 측정한 상관까지 비교하고 표본의 불확실성도 따져야 합니다.</p></details></section>
+        <details class="ref-notes learn-notes"><summary>참고사항 · 수식과 출처</summary><p>표에 쓴 벨 상태는 |Φ⁺⟩ = (|00⟩ + |11⟩)/√2입니다. 위의 일치 확률은 이 특정한 상태와 이상적인 측정을 가정합니다.</p><a class="source-link" href="https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/multiple-systems/quantum-information" target="_blank" rel="noopener noreferrer">IBM Quantum Learning · 여러 큐비트의 상태</a></details>
+        <aside class="learn-to-lab" aria-label="관련 체험"><h3>이 개념을 체험하려면</h3><p>얽힌 쌍과 같은 값을 복사한 쌍에 같은 조작을 했을 때 결과를 비교할 수 있습니다.</p><div><span class="learn-lab-name">1~4큐비트 실험대</span></div></aside>
+        <nav class="learn-pages" aria-label="학습 글 이동"><a class="learn-neighbor" href="#learn/basis"><span>이전 글</span><strong>측정 기준 고르기</strong></a><a class="learn-neighbor" href="#learn/search"><span>다음 글</span><strong>그로버 탐색</strong></a></nav>
+        <a href="#learn" class="text-link">전체 목차로</a>
+      </article>
+<article class="learn-article" id="learn/search" data-lesson="search" aria-labelledby="read-title-search">
+        <header class="learn-head"><p class="learn-meta"><span>응용</span><span>7 / 10장</span><span>그로버 탐색</span></p>
+          <h2 id="read-title-search" class="info-title" tabindex="-1">조건에 맞는 후보를 어떻게 더 자주 읽을까요?</h2><p class="learn-deck">그로버 탐색은 후보의 규칙이나 순서를 활용하기 어려울 때, 조건을 검사하는 연산을 이용해 해를 찾는 양자 알고리즘입니다. 가능한 후보를 같은 진폭으로 준비한 뒤, 조건을 만족하는 후보가 측정될 가능성을 높입니다.</p></header>
+        <section class="learn-prose"><h3>조건 검사와 진폭 증폭</h3><p>먼저 조건을 만족하는 후보의 진폭에만 부호를 바꿉니다. 이 연산을 오라클이라고 합니다. 부호를 바꾸는 것만으로는 확률이 달라지지 않습니다. 이어서 후보들의 진폭을 평균을 기준으로 뒤집으면 간섭이 일어나 표시된 후보 쪽으로 확률이 모일 수 있습니다.</p></section><figure class="learn-visual">
+      <picture>
+        <source media="(max-width: 480px)" srcset="learn-search-small.webp" width="900" height="612">
+        <img src="learn-search.webp" width="1290" height="675" alt="여덟 후보 중 하나가 해인 이상적인 그로버 탐색에서 0회, 1회, 2회, 3회 반복한 뒤의 성공 확률은 각각 12.5%, 78.1%, 94.5%, 33.0%입니다." loading="lazy" decoding="async">
+      </picture>
+      <figcaption><strong>반복 횟수와 해를 찾을 확률</strong><p>여덟 후보 중 하나가 해인 이상적인 그로버 탐색입니다. 한 번 반복할 때마다 조건에 맞는 후보의 위상을 바꾸고 모든 후보의 진폭을 섞습니다.</p></figcaption>
+    </figure><section class="learn-prose"><h3>반복 횟수가 중요한 이유</h3><p>위의 두 연산이 한 번의 그로버 반복입니다. 여덟 후보 중 해가 하나라면 이상적인 장치에서 두 번 반복한 뒤 성공 확률은 약 94.5%입니다. 한 번 더 반복하면 이미 해 쪽으로 모였던 진폭이 다시 퍼지면서 약 33.0%로 내려갑니다.</p></section><section class="learn-prose"><h3>확인을 얼마나 아낄 수 있을까요?</h3><p>해가 하나인 큰 비정렬 문제에서 고전적인 순차 탐색은 후보 수에 비례하는 검사가 필요합니다. 같은 조건 검사만 사용할 수 있을 때 그로버 탐색은 대략 후보 수의 제곱근에 비례하는 호출로 해를 높은 확률로 찾습니다. 전체 실행시간을 비교할 때에는 자료 준비, 오라클 구현, 찾은 후보의 검증 비용도 포함해야 합니다.</p></section>
+        <div class="learn-example"><table><caption>후보 여덟 개, 해 한 개에서의 이론값</caption><thead><tr><th scope="col">그로버 반복</th><th scope="col">측정한 후보가 해일 확률</th></tr></thead>
+          <tbody><tr><th scope="row">0회</th><td>12.5%</td></tr><tr><th scope="row">1회</th><td>78.1%</td></tr><tr><th scope="row">2회</th><td>94.5%</td></tr><tr><th scope="row">3회</th><td>33.0%</td></tr></tbody></table></div>
+        <section class="learn-check"><h3>스스로 확인하기</h3><p>그로버 탐색에서 조건에 맞는 후보의 부호만 바꾸고 바로 측정하면, 그 후보가 더 자주 나올까요?</p><details><summary>해설 보기</summary><p>부호만 바꾸면 진폭의 크기가 그대로이므로 해당 후보의 측정 확률도 그대로입니다. 그다음에 후보들의 진폭을 섞어 간섭을 일으켜야 표시된 후보의 확률이 달라집니다.</p></details></section>
+        <details class="ref-notes learn-notes"><summary>참고사항 · 수식과 출처</summary><p>균등하게 시작해 N개 중 M개가 조건을 만족하면, k회 그로버 반복 후 성공 확률은 sin²((2k + 1)θ)입니다. 이때 sin²θ = M/N입니다.</p><a class="source-link" href="https://quantum.cloud.ibm.com/learning/en/modules/computer-science/grovers" target="_blank" rel="noopener noreferrer">IBM Quantum Learning · 그로버 탐색</a></details>
+        <aside class="learn-to-lab" aria-label="관련 체험"><h3>이 개념을 체험하려면</h3><p>후보를 강조하는 횟수와 해를 확인하는 데 든 호출 수를 비교할 수 있습니다.</p><div><span class="learn-lab-name">팬게놈의 갈림길</span></div></aside>
+        <nav class="learn-pages" aria-label="학습 글 이동"><a class="learn-neighbor" href="#learn/entanglement"><span>이전 글</span><strong>두 큐비트의 얽힘</strong></a><a class="learn-neighbor" href="#learn/optimization"><span>다음 글</span><strong>조합 최적화와 QAOA</strong></a></nav>
+        <a href="#learn" class="text-link">전체 목차로</a>
+      </article>
+<article class="learn-article" id="learn/optimization" data-lesson="optimization" aria-labelledby="read-title-optimization">
+        <header class="learn-head"><p class="learn-meta"><span>심화</span><span>8 / 10장</span><span>조합 최적화와 QAOA</span></p>
+          <h2 id="read-title-optimization" class="info-title" tabindex="-1">후보가 많을 때 좋은 조합은 어떻게 찾을까요?</h2><p class="learn-deck">조합 최적화는 가능한 선택 가운데 정해 둔 점수가 가장 좋은 조합을 찾는 문제입니다. 양자 근사 최적화 알고리즘(QAOA)은 양자 회로로 후보를 뽑고, 고전 컴퓨터로 회로의 설정을 조정합니다.</p></header>
+        <section class="learn-prose"><h3>먼저 좋은 답의 기준을 세워요</h3><p>세 점을 선으로 이어 삼각형을 만들고 각 점을 두 편 중 한쪽에 배정해 봅시다. 서로 다른 편을 연결하는 선 하나마다 1점을 주면, 세 점이 같은 편일 때는 0점이고 한 점만 다른 편이면 2점입니다. 어떤 배정으로도 세 선을 모두 가를 수 없으므로 최댓값은 2점입니다. 이 문제를 최대 절단이라고 합니다.</p></section><figure class="learn-visual">
+      <picture>
+        <source media="(max-width: 480px)" srcset="learn-optimization-small.webp" width="900" height="714">
+        <img src="learn-optimization.webp" width="1290" height="717" alt="삼각형의 세 점 A, B, C를 모두 같은 편에 놓으면 두 편 사이의 선은 0개입니다. A와 B·C를 서로 반대편에 놓으면 두 선이 양편 사이를 이어 최대 점수 2를 얻습니다." loading="lazy" decoding="async">
+      </picture>
+      <figcaption><strong>두 편 사이를 잇는 선을 얼마나 많이 만들 수 있을까요?</strong><p>선으로 연결한 세 점을 두 편으로 나눈 예입니다. 세 점이 같은 편에 있으면 양편을 잇는 선은 0개입니다. A만 반대편에 두면 A와 B, A와 C를 잇는 두 선을 셀 수 있습니다.</p></figcaption>
+    </figure><section class="learn-prose"><h3>후보의 점수를 회로에 반영해요</h3><p>QAOA에서는 후보의 점수에 따라 그 후보의 위상을 바꾼 다음, 후보들의 진폭을 섞는 조작을 적용합니다. 측정해 얻은 후보들의 평균 점수를 계산하고, 고전 컴퓨터가 위상과 섞기의 세기를 조정해 다시 시도합니다. 조절값이 달라지면 자주 뽑히는 후보도 달라집니다.</p></section><section class="learn-prose"><h3>얻은 후보를 평가하는 방법</h3><p>삼각형처럼 작은 문제는 모든 배정을 계산해 최댓값을 확인할 수 있습니다. 큰 문제에서는 알려진 좋은 해, 고전 알고리즘의 해와 비교합니다. 평균 점수와 최적해가 나온 비율은 서로 다른 성과 지표이고, 어느 경우든 총 계산 비용도 함께 살펴야 합니다.</p></section>
+        <div class="learn-example"><table><caption>삼각형의 세 점 A, B, C를 두 편에 배정할 때</caption><thead><tr><th scope="col">한쪽 편</th><th scope="col">다른 편</th><th scope="col">두 편을 잇는 선</th></tr></thead>
+          <tbody><tr><th scope="row">A, B, C</th><td>비어 있음</td><td>0개</td></tr><tr><th scope="row">A</th><td>B, C</td><td>2개</td></tr><tr><th scope="row">A, B</th><td>C</td><td>2개</td></tr></tbody></table></div>
+        <section class="learn-check"><h3>스스로 확인하기</h3><p>QAOA에서 어떤 후보가 가장 자주 측정됐습니다. 그것만으로 그 후보가 최적해라고 결론 내릴 수 있을까요?</p><details><summary>해설 보기</summary><p>측정 빈도는 그 회로가 후보를 얼마나 자주 뽑는지 알려줍니다. 후보가 최적해인지는 목적함수의 값으로 판단합니다. 작은 문제라면 모든 후보를 같은 기준으로 채점해 최댓값이나 최솟값과 비교할 수 있습니다.</p></details></section>
+        <details class="ref-notes learn-notes"><summary>참고사항 · 수식과 출처</summary><p>최대 절단의 이진 변수 xᵢ는 점 i가 속한 편(0 또는 1)을 나타냅니다. 선 (i,j)마다 xᵢ ≠ xⱼ이면 1점을 더합니다. QAOA에서는 비용 연산과 섞기 연산을 p층 적용하고 각 층의 각도를 조절합니다.</p><a class="source-link" href="https://arxiv.org/abs/1411.4028" target="_blank" rel="noopener noreferrer">Farhi 등 · 양자 근사 최적화 알고리즘과 최대 절단</a></details>
+        <aside class="learn-to-lab" aria-label="관련 체험"><h3>이 개념을 체험하려면</h3><p>같은 점수표를 사용해 전수 비교가 고른 후보와 회로가 자주 뽑은 후보를 대조할 수 있습니다.</p><div><span class="learn-lab-name">유전형 데이터 복원 실험</span></div></aside>
+        <nav class="learn-pages" aria-label="학습 글 이동"><a class="learn-neighbor" href="#learn/search"><span>이전 글</span><strong>그로버 탐색</strong></a><a class="learn-neighbor" href="#learn/kernel"><span>다음 글</span><strong>양자 커널과 예측</strong></a></nav>
+        <a href="#learn" class="text-link">전체 목차로</a>
+      </article>
+<article class="learn-article" id="learn/kernel" data-lesson="kernel" aria-labelledby="read-title-kernel">
+        <header class="learn-head"><p class="learn-meta"><span>심화</span><span>9 / 10장</span><span>양자 커널과 예측</span></p>
+          <h2 id="read-title-kernel" class="info-title" tabindex="-1">두 데이터를 양자 상태로 바꾸면 어떻게 비교할까요?</h2><p class="learn-deck">두 데이터를 비교할 때 길이를 중요하게 볼지, 모양을 중요하게 볼지에 따라 닮았다는 판단이 달라집니다. 커널은 선택한 특징을 바탕으로 입력 둘의 관계를 수치로 나타냅니다. 양자 커널의 한 방법은 데이터를 각각 양자 상태로 바꾸어 얼마나 겹치는지 재는 것입니다.</p></header>
+        <section class="learn-prose"><h3>자료를 상태로 바꾸는 규칙</h3><p>센서에서 얻은 숫자 하나를 큐비트를 회전시키는 각도로 바꾼다고 해 봅시다. 같은 숫자는 같은 상태가 되고, 다른 숫자는 회전량에 따라 서로 다른 상태가 됩니다. 어떤 값들을 가깝게 취급할지는 이 변환 규칙에 달려 있습니다.</p></section><figure class="learn-visual">
+      <picture>
+        <source media="(max-width: 480px)" srcset="learn-kernel-small.webp" width="900" height="630">
+        <img src="learn-kernel.webp" width="1290" height="663" alt="0 상태를 기준으로 세 방향을 비교한 그림입니다. 블로흐 구에서 0도, 90도, 180도 떨어진 상태는 각각 0, 플러스, 1이며 기준 상태와의 겹침 제곱은 각각 1, 0.5, 0입니다." loading="lazy" decoding="async">
+      </picture>
+      <figcaption><strong>기준 상태와 이루는 각도에 따른 겹침</strong><p>블로흐 구는 한 큐비트의 순수 상태를 구 표면의 방향으로 나타냅니다. 0과 같은 방향인 상태는 겹침 제곱이 1이고, 직각인 플러스 상태는 0.5, 맞은편의 1 상태는 0입니다.</p></figcaption>
+    </figure><section class="learn-prose"><h3>겹침을 어떻게 읽을까요?</h3><p>두 순수 상태의 겹침을 제곱한 값은 0에서 1 사이입니다. 같은 물리적 상태이면 1이고, 한 번의 적절한 측정으로 완전히 구별할 수 있는 두 상태라면 0입니다. 이상적인 회로에서는 첫 번째 입력의 준비 조작 뒤에 두 번째 입력의 준비 조작을 거꾸로 적용합니다. 처음의 0 상태로 돌아오는 확률이 두 상태의 겹침 제곱입니다.</p></section><section class="learn-prose"><h3>유사도를 예측에 이용할 때</h3><p>여러 입력 쌍의 커널 값을 모으면 분류나 회귀에 쓸 수 있습니다. 유사도를 정확히 계산하는 것과, 그 유사도가 실제 과제에 도움이 되는지는 별개의 질문입니다. 학습에 쓰지 않은 자료의 예측 오차와 계산 비용을 같은 조건의 고전 커널과 비교합니다.</p></section>
+        <div class="learn-example"><table><caption>0으로 준비한 기준 상태와 세 상태의 겹침 제곱</caption><thead><tr><th scope="col">비교할 상태</th><th scope="col">겹침 제곱</th></tr></thead>
+          <tbody><tr><th scope="row">0</th><td>1</td></tr><tr><th scope="row">플러스</th><td>0.5</td></tr><tr><th scope="row">1</th><td>0</td></tr></tbody></table></div>
+        <section class="learn-check"><h3>스스로 확인하기</h3><p>두 입력의 양자 커널 값이 1입니다. 두 입력의 실제 분류 정답도 반드시 같을까요?</p><details><summary>해설 보기</summary><p>이 커널에서 1은 선택한 변환이 두 입력을 같은 물리적 상태에 대응시켰다는 뜻입니다. 변환 과정에서 분류에 필요한 차이가 사라졌을 수도 있습니다. 실제 정답이 같은지는 별도로 확인해야 합니다.</p></details></section>
+        <details class="ref-notes learn-notes"><summary>참고사항 · 수식과 출처</summary><p>커널은 특징 공간에서 두 입력의 내적을 계산하는 함수입니다. 순수 상태를 이용한 겹침 커널은 K(x,y) = |⟨φ(y)|φ(x)⟩|²입니다. 한 큐비트의 블로흐 구에서 두 상태 방향 사이의 각도가 θ일 때 K = cos²(θ/2)입니다. 이 간단한 예시는 고전 공식으로도 계산할 수 있습니다.</p><a class="source-link" href="https://doi.org/10.1038/s41586-019-0980-2" target="_blank" rel="noopener noreferrer">Havlíček 등 · 양자 상태로 유사도를 계산하는 방법</a></details>
+        <aside class="learn-to-lab" aria-label="관련 체험"><h3>이 개념을 체험하려면</h3><p>같은 자료에 서로 다른 유사도 규칙을 적용하면 예측이 어떻게 달라지는지 볼 수 있습니다.</p><div><span class="learn-lab-name">벚꽃의 개화 달력</span></div></aside>
+        <nav class="learn-pages" aria-label="학습 글 이동"><a class="learn-neighbor" href="#learn/optimization"><span>이전 글</span><strong>조합 최적화와 QAOA</strong></a><a class="learn-neighbor" href="#learn/noise"><span>다음 글</span><strong>실제 장치의 측정 오류</strong></a></nav>
+        <a href="#learn" class="text-link">전체 목차로</a>
+      </article>
+<article class="learn-article" id="learn/noise" data-lesson="noise" aria-labelledby="read-title-noise">
+        <header class="learn-head"><p class="learn-meta"><span>심화</span><span>10 / 10장</span><span>실제 장치의 측정 오류</span></p>
+          <h2 id="read-title-noise" class="info-title" tabindex="-1">많이 재면 잘못 읽는 문제도 사라질까요?</h2><p class="learn-deck">양자 장치에서는 상태를 준비할 때, 조작을 가할 때, 결과를 기록할 때 각각 오차가 생길 수 있습니다. 그중 판독 오류는 장치가 측정 결과에 잘못된 이름을 붙여 기록하는 일입니다.</p></header>
+        <section class="learn-prose"><h3>기록이 흔들리는 두 가지 이유</h3><p>매번 0으로 준비해도 판독기가 2% 확률로 1을 적는다고 가정해 봅시다. 실험을 다시 할 때마다 잘못 기록되는 개수는 달라집니다. 횟수를 늘리면 관측 비율의 우연한 흔들림은 작아지지만, 그 비율은 2%에 가까워집니다.</p></section><figure class="learn-visual">
+      <picture>
+        <source media="(max-width: 480px)" srcset="learn-noise-small.webp" width="900" height="840">
+        <img src="learn-noise.webp" width="1290" height="645" alt="확률 2%로 0을 1로 읽는 가상 판독기에서 100번의 기록 예 가운데 두 곳에 가위표가 있습니다. 잘못 읽는 횟수의 기댓값은 100번에서 2개, 1,000번에서 20개입니다." loading="lazy" decoding="async">
+      </picture>
+      <figcaption><strong>틀린 기록의 개수와 비율을 따로 보세요</strong><p>점 하나는 판독 한 번입니다. 가위표는 0을 1로 잘못 적은 자리입니다. 그림은 100번 중 두 번 틀린 한 예이며, 같은 판독기를 다시 쓰면 가위표의 위치와 개수가 달라질 수 있습니다.</p></figcaption>
+    </figure><section class="learn-prose"><h3>오류의 방향을 따로 살펴요</h3><p>0을 준비한 뒤 얼마나 자주 1로 기록되는지 재고, 1을 준비한 뒤 얼마나 자주 0으로 기록되는지도 잽니다. 두 오류율은 서로 다를 수 있습니다. 기준이 되는 상태를 얼마나 정확히 준비했는지, 장치의 특성이 측정 중에 변했는지도 함께 점검해야 합니다.</p></section><section class="learn-prose"><h3>보정으로 알 수 있는 것</h3><p>판독 특성을 독립적으로 측정해 두면, 수집한 기록 전체에서 원래의 결과 분포를 추정하는 데 활용할 수 있습니다. 기록 하나하나에서 어느 값이 틀렸는지까지 알아내기는 어렵습니다. 보정한 수치에도 추정의 불확실성이 남습니다.</p></section>
+        <div class="learn-example"><table><caption>참값 0을 매번 독립적으로 2% 확률로 잘못 읽는 판독기</caption><thead><tr><th scope="col">반복 횟수</th><th scope="col">1로 기록되는 기대 개수</th><th scope="col">기대 비율</th></tr></thead>
+          <tbody><tr><th scope="row">100회</th><td>2개</td><td>2%</td></tr><tr><th scope="row">1,000회</th><td>20개</td><td>2%</td></tr></tbody></table></div>
+        <section class="learn-check"><h3>스스로 확인하기</h3><p>항상 0이 나와야 하는 회로의 1,000회 기록에서 1이 18개 나왔습니다. 횟수를 늘리면 잘못 읽힐 비율이 0%가 될까요?</p><details><summary>해설 보기</summary><p>장치가 독립적으로 2% 확률로 0을 1로 잘못 읽는다는 예시에서는, 관측 비율 1.8%가 충분히 많이 측정하면 2% 가까이 모입니다. 실제 장치의 오류 원인과 크기를 추정하려면 이미 알고 있는 상태로 판독 특성을 따로 측정해야 합니다.</p></details></section>
+        <details class="ref-notes learn-notes"><summary>참고사항 · 수식과 출처</summary><p>각 판독에서 확률 e로 0을 1로 기록하면 n번 중 잘못 적힌 결과의 기대 개수는 n·e입니다. 표의 2%는 계산을 위한 가정입니다.</p><a class="source-link" href="https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-mitigation" target="_blank" rel="noopener noreferrer">IBM Quantum Learning · 측정 오류와 보정</a></details>
+        <aside class="learn-to-lab" aria-label="관련 체험"><h3>이 개념을 체험하려면</h3><p>이상적인 판독을 가정한 실험에서, 장치 오류가 없어도 생기는 표본 변동을 볼 수 있습니다.</p><div><span class="learn-lab-name">1~4큐비트 실험대</span></div></aside>
+        <nav class="learn-pages" aria-label="학습 글 이동"><a class="learn-neighbor" href="#learn/kernel"><span>이전 글</span><strong>양자 커널과 예측</strong></a><a class="learn-neighbor" href="#learn"><span>다시 읽기</span><strong>개념 학습 목차</strong></a></nav>
+        <a href="#learn" class="text-link">전체 목차로</a>
+      </article>
+      <!-- qplay:learning-end -->
+    </section>
+    <section id="bakery-page" aria-label="오븐 두 대, 빵집을 열어라" hidden></section>
+    <section id="forensics-page" aria-label="양자 감식반" hidden></section>
+    <section id="lab-view" class="sub-view" hidden>
+      <a class="back" href="#experiments">체험 목록</a>
+      <header class="sub-head">
+        <span id="lab-kicker" class="kicker"></span>
+        <h1 id="lab-title" tabindex="-1"></h1>
+        <p id="lab-desc"></p>
+      </header>
+      <div id="labs"></div>
+      <nav class="lab-foot" aria-label="관련 체험과 자료"><a class="text-link" href="#experiments">다른 실험 고르기</a><a class="text-link" id="lab-concept" href="#learn">관련 개념 읽기</a><a class="text-link" id="lab-note" href="#notes">이 실험의 연구 근거</a></nav>
+    </section>
+    <section id="learn-view" class="sub-view" aria-label="양자 개념 학습" hidden></section>
+    <section id="info-view" class="sub-view" hidden></section>
+  </main>
+
+  <footer class="foot"><div class="wrap foot-in"><span><b>Q-play</b> 양자 체험실</span><small class="foot-rights" lang="en">© 2026 Q-play. All rights reserved.</small></div></footer>
+  <div id="chatbot-root"></div>
+  <script src="sim.js?v=9e24526a8c18" defer></script>
+  <script src="tutor-quantum-topics.js?v=ff65a1f5e0b4" defer></script>
+  <script src="tutor-dna-topics.js?v=ac4298d6dc50" defer></script>
+  <script src="tutor-physics-topics.js?v=9b40add249fc" defer></script>
+  <script src="tutor-technology-topics.js?v=3d72c3486e60" defer></script>
+  <script src="tutor-extra-topics.js?v=ef5cf41521bd" defer></script>
+  <script src="tutor-practice-topics.js?v=152638ba6e38" defer></script>
+  <script src="tutor-bank-physics.js?v=7f024105d7e7" defer></script>
+  <script src="tutor-bank-tech.js?v=c82e18b8456d" defer></script>
+  <script src="tutor-bank-intro.js?v=7d56d09e67fc" defer></script>
+  <script src="tutor-bank-applied.js?v=22109291afee" defer></script>
+  <script src="tutor-bank-variants.js?v=500449f6259b" defer></script>
+  <script src="tutor-term-variants.js?v=7f0e9ffeee32" defer></script>
+  <script src="tutor-term-matcher.js?v=c1993532d349" defer></script>
+  <script src="tutor-faq.js?v=81a2a68539bd" defer></script>
+  <script src="tutor-deep-atlas-core.js?v=96e4c89d95fa" defer></script>
+  <script src="tutor-deep-atlas-tech.js?v=987d920c7329" defer></script>
+  <script src="tutor-deep-atlas-physics.js?v=e20dba88629e" defer></script>
+  <script src="tutor-deep-atlas-labs.js?v=b65cd1d6b871" defer></script>
+  <script src="tutor-deep-atlas-everyday.js?v=ba6b273fbc29" defer></script>
+  <script src="tutor-deep-atlas-cloud.js?v=451cd0f3e0e4" defer></script>
+  <script src="tutor-deep-atlas-conversations.js?v=2710d3b91c08" defer></script>
+  <script src="tutor-lab-choices.js?v=a4dce29330e5" defer></script>
+  <script src="tutor-deep-foundations.js?v=7dfa1dc5bdcf" defer></script>
+  <script src="tutor-deep-qubits.js?v=375904beb96b" defer></script>
+  <script src="tutor-deep-physics.js?v=81289d01a064" defer></script>
+  <script src="tutor-deep-extensions.js?v=3d6b9f1dbe2c" defer></script>
+  <script src="tutor-deep-tech.js?v=4e8fc2acaf7b" defer></script>
+  <script src="tutor-deep-labs.js?v=611b200650a1" defer></script>
+  <script src="tutor-deep-lab-parameters.js?v=b1aadd869fc6" defer></script>
+  <script src="tutor-deep-qubit-parameters.js?v=513b4f142734" defer></script>
+  <script src="tutor-photon-calculator.js?v=87b4a45c58c8" defer></script>
+  <script src="tutor-daily-dialogues.js?v=93d82a13eb64" defer></script>
+  <script src="tutor-expanded-dialogues.js?v=c2fb5dea4b70" defer></script>
+  <script src="tutor-everyday-language.js?v=2df2c27574ca" defer></script>
+  <script src="tutor-paired-questions.js?v=c4f639f69920" defer></script>
+  <script src="tutor-everyday-calculator.js?v=2519e2fdbaea" defer></script>
+  <script src="tutor-deep.js?v=83e2c9b87b24" defer></script>
+  <script src="tutor-language.js?v=5287c4a4f3c2" defer></script>
+  <script src="tutor-core-intents.js?v=7b518b53210a" defer></script>
+  <script src="tutor-lab-intents.js?v=9f5c74607475" defer></script>
+  <script src="tutor-semantic-terms.js?v=8f3d977db7e2" defer></script>
+  <script src="tutor-semantic.js?v=2c34de436057" defer></script>
+  <script src="tutor-natural.js?v=aeeaf2d115a2" defer></script>
+  <script src="tutor-en-faq.js?v=cd56ec1cac79" defer></script>
+  <script src="tutor-en-guides.js?v=464acf35d2a8" defer></script>
+  <script src="tutor-en-dialogues.js?v=03427cc2fddc" defer></script>
+  <script src="tutor-en-physlabs.js?v=4c8838f5cdbf" defer></script>
+  <script src="tutor-en-coretech.js?v=5af34753760a" defer></script>
+  <script src="tutor-en-phrasing.js?v=db9e6745f9e4" defer></script>
+  <script src="tutor-english.js?v=d0bb3d343cc7" defer></script>
+  <script src="lab-guides-research.js?v=6132d6766635" defer></script>
+  <script src="lab-guides-everyday.js?v=508260c4c100" defer></script>
+  <script src="mission-bakery.js?v=e8ee27b19923" defer></script>
+  <script src="mission-forensics.js?v=b94197293501" defer></script>
+  <script src="tutor-site-guide.js?v=62f826ebe856" defer></script>
+  <script src="mission-tutor.js?v=5b48d254b952" defer></script>
+  <script src="tutor-question-finder.js?v=3ba1d4cf27fd" defer></script>
+  <script src="tutor-comparisons.js?v=c45870e66bd6" defer></script>
+  <script src="tutor.js?v=6ed2b72c14e5" defer></script>
+  <script src="tutor-qubit.js?v=5e0dee20510b" defer></script>
+  <script src="tutor-dna.js?v=8310262e649a" defer></script>
+  <script src="tutor-seed-weather.js?v=e62eeabc6575" defer></script>
+  <script src="tutor-bloom-frost.js?v=b1ce498a2af4" defer></script>
+  <script src="tutor-path-maize.js?v=ec0cc6f7b7c2" defer></script>
+  <script src="seed.js?v=72998a60b79f" defer></script>
+  <script src="weather.js?v=e42dfb4e877a" defer></script>
+  <script src="qubit.js?v=69c322c53061" defer></script>
+  <script src="dna.js?v=a32aae70cb52" defer></script>
+  <script src="bloom.js?v=506f2c0206d5" defer></script>
+  <script src="frost.js?v=6885da03377c" defer></script>
+  <script src="path.js?v=cd4d5ebc7264" defer></script>
+  <script src="maize.js?v=c84e1bed0607" defer></script>
+  <script src="catalog.js?v=0a59ad116fa9" defer></script>
+  <script src="journey-copy.js?v=725c51db957c" defer></script>
+  <script src="everyday-data.js?v=90deb07f3f8a" defer></script>
+  <script src="polar-channel.js?v=8caac94b8c79" defer></script>
+  <script src="everyday.js?v=007c47d15725" defer></script>
+  <script src="learn.js?v=7cb9e9235388" defer></script>
+  <script src="film.js?v=3082f5e09f5e" defer></script>
+  <script src="offline-download.js?v=16f4a56c9466" defer></script>
+  <script src="forensics-model.js?v=b47806bcdcb5" defer></script>
+  <script src="forensics-scene.js?v=7292a8076531" defer></script>
+  <script src="forensics.js?v=1d42dc178cc0" defer></script>
+  <script src="tutor-bakery.js?v=9473e28e8c95" defer></script>
+  <script src="bakery-model.js?v=9e233dfcbde7" defer></script>
+  <script src="bakery-geometry.js?v=c80490064256" defer></script>
+  <script src="bakery-scene.js?v=ce9c03281a08" defer></script>
+  <script src="bakery-paths.js?v=f5e35bcb1f24" defer></script>
+  <script src="bakery-lab.js?v=248091e167be" defer></script>
+  <script src="bakery.js?v=b62f62ad2998" defer></script>
+  <script src="app.js?v=3377108a9929" defer></script>
+</body>
+</html>

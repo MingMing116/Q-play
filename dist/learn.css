@@ -1,0 +1,106 @@
+.learn-intro { margin:0 0 1.15rem }
+.learn-layout { display:grid; grid-template-columns:minmax(205px,24%) minmax(0,1fr); align-items:start; gap:clamp(1.35rem,4.1vw,4.5rem) }
+.learn-side { position:sticky; top:1.2rem; align-self:start; min-width:0 }
+.learn-desktop,.learn-mobile { background:white; border:1px solid var(--line); border-radius:1rem; padding:1.1rem }
+.learn-desktop h2 { margin:.15rem .35rem 1.05rem; font-size:1.3rem; letter-spacing:-.045em }
+.learn-level + .learn-level { margin-top:.75rem; padding-top:.75rem; border-top:1px solid #eaecf4 }
+.learn-level h3 { margin:.15rem .45rem .2rem; font-size:.87rem; color:#555e77; letter-spacing:-.015em }
+.learn-level ol { padding:0; margin:0; list-style:none }
+.learn-level a { display:flex; min-height:44px; gap:.63rem; align-items:center; border-radius:.55rem; padding:.52rem .48rem; font-size:.96rem; line-height:1.35; font-weight:620; color:#414962 }
+.learn-level a span { font-variant-numeric:tabular-nums; color:#687292; font-size:.85rem; font-weight:550 }
+.learn-level a:hover,.learn-level a[aria-current] { background:#eff1ff; color:var(--blue-dark) }
+.learn-level a[aria-current] { box-shadow:inset 3px 0 var(--blue); font-weight:750 }
+.learn-level a[aria-current] span { color:var(--blue-dark) }
+.learn-mobile { display:none }
+.learn-article { min-width:0; max-width:49rem; width:100% }
+.learn-head { padding:.2rem 0 1.45rem; border-bottom:1px solid var(--line) }
+.learn-meta { display:flex; flex-wrap:wrap; gap:.7rem; align-items:center; margin:0 0 .65rem; color:var(--muted); font-size:.9rem; font-weight:600 }
+.learn-meta span:first-child { font-weight:750; color:var(--blue-dark) }
+.learn-meta span + span { padding-left:.7rem; border-left:1px solid #b2b8d0; line-height:1.15 }
+.learn-head :is(h1,h2) { margin:.35rem 0 .85rem; color:var(--ink); font-size:clamp(2rem,3.35vw,3.25rem); letter-spacing:-.065em; line-height:1.24 }
+.learn-deck,.learn-prose p,.learn-check p,.learn-to-lab p,.learn-notes p { margin:0; color:#434b63; line-height:1.75; font-size:1rem }
+.learn-head .learn-deck { font-size:clamp(1.03rem,1.35vw,1.19rem); color:#353c54 }
+.learn-prose,.learn-to-lab { margin:1.65rem 0 0 }
+.learn-prose :is(h2,h3),.learn-check :is(h2,h3),.learn-to-lab :is(h2,h3) { margin:0 0 .52rem; line-height:1.42; font-size:clamp(1.18rem,1.75vw,1.45rem); letter-spacing:-.043em }
+.learn-example { margin:1.25rem 0 0; border:1px solid #dbe0f2; border-radius:.85rem; background:white; padding:.8rem 1rem .3rem }
+.learn-example table { width:100%; border-collapse:collapse; text-align:left; line-height:1.5; font-size:1rem }
+.learn-example caption { padding:.05rem 0 .6rem; text-align:left; font-size:1.03rem; font-weight:740; color:#303a68 }
+.learn-example th,.learn-example td { padding:.53rem .4rem; white-space:normal; word-break:normal; overflow-wrap:anywhere }
+.learn-example thead { background:var(--lavender); color:#354075; font-size:.91rem }
+.learn-example th[scope=row] { color:#3e465e; font-weight:650 }
+.learn-example tbody tr + tr { border-top:1px solid #ebedf4 }
+.learn-check { margin:1.4rem 0 0; padding:1rem 1.15rem; background:#eef0ff; border:1px solid #d8ddfa; border-radius:.85rem }
+.learn-check :is(h2,h3) { font-size:1.06rem; color:#35418a }
+.learn-check details { margin-top:.35rem }
+.learn-check summary { width:fit-content; min-height:44px; padding:.61rem 0 .4rem; font-size:.96rem; font-weight:750; color:var(--blue-dark) }
+.learn-check details p { margin:.3rem 0 .2rem; border-top:1px solid #d8ddf3; padding-top:.55rem }
+.learn-to-lab > div { display:flex; gap:.5rem; flex-wrap:wrap; margin:.7rem 0 1.1rem }
+.learn-lab-link { display:inline-flex; align-items:center; min-height:44px; padding:.52rem .9rem; border:1px solid #cad1ed; border-radius:.55rem; background:white; color:var(--blue-dark); font-size:.96rem; font-weight:680 }
+.learn-lab-link:hover { border-color:var(--blue); background:var(--lavender) }
+.learn-notes p { margin:.05rem 0 .6rem }
+.learn-pages { display:flex; gap:.7rem; margin:1.25rem 0 1rem; border-top:1px solid var(--line); padding-top:.8rem }
+.learn-neighbor { flex:1; padding:.72rem .65rem; border-radius:.55rem; display:flex; flex-direction:column; color:var(--blue-dark) }
+.learn-neighbor:last-child { text-align:right; align-items:flex-end }
+.learn-neighbor span { color:var(--muted); font-size:.88rem; font-weight:570 }
+.learn-neighbor strong { font-size:1rem; font-weight:690; margin-top:.14rem }
+.learn-neighbor:hover { background:var(--lavender) }
+@media(max-width:760px) {
+  .learn-layout { display:block }
+  .learn-side { position:static; margin-bottom:1.25rem }
+  .learn-desktop { display:none }
+  .learn-mobile { display:block; padding:.2rem .9rem }
+  .learn-mobile > summary { min-height:46px; padding:.58rem .05rem; color:var(--blue-dark); font-size:.95rem; font-weight:740 }
+  .learn-mobile > summary b { margin-left:.5rem; font-weight:550; color:#565f77 }
+  .learn-mobile[open] nav { padding:.35rem 0 .65rem; border-top:1px solid var(--line) }
+  .learn-level + .learn-level { margin-top:.45rem; padding-top:.45rem }
+  .learn-head { padding-bottom:1.05rem }
+  .learn-example { padding:.6rem .55rem .2rem }
+  .learn-example th,.learn-example td { padding:.48rem .32rem }
+  .learn-prose,.learn-to-lab { margin-top:1.22rem }
+}
+@media(max-height:640px) and (min-width:761px) { .learn-side { position:static } }
+@media(forced-colors:active) { .learn-level a[aria-current] { outline:2px solid Highlight; outline-offset:-2px } }
+
+.learn-catalogue-head { padding:clamp(.5rem,2vw,1.25rem) 0 1.4rem }
+.learn-catalogue-head h1 { display:flex; gap:.5rem 1.1rem; flex-wrap:wrap; align-items:baseline; margin:0; color:var(--ink); line-height:1.2; font-size:clamp(2rem,4.1vw,3.5rem); letter-spacing:-.06em }
+.learn-catalogue-head h1 span { font-size:clamp(1.05rem,1.5vw,1.3rem); letter-spacing:-.03em; font-weight:700; color:var(--blue-dark) }
+.learn-catalogue-head p { margin:.6rem 0 0; color:var(--muted); line-height:1.6 }
+.learn-catalogue { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.9rem; align-items:start }
+.learn-group { background:white; border:1px solid var(--line); border-radius:1rem; overflow:hidden }
+.learn-group h2 { display:flex; gap:.65rem; align-items:baseline; margin:0; padding:.9rem 1rem .75rem; background:#eff1fa; color:#35416e; font-size:1.17rem; letter-spacing:-.04em }
+.learn-group h2 small { color:#545d78; font-size:.9rem; font-weight:550 }
+.learn-group ol { list-style:none; margin:0; padding:0 .55rem }
+.learn-group li + li { border-top:1px solid #e9eaf2 }
+.learn-group a { display:flex; align-items:baseline; gap:.55rem; padding:.8rem .45rem; border-radius:.5rem; line-height:1.45; color:var(--ink) }
+.learn-group a:hover,.learn-group a:focus-visible { background:#f3f4ff; color:var(--blue-dark) }
+.learn-group a:focus-visible { outline-offset:-2px }
+.learn-number { flex-shrink:0; font-size:.88rem; font-variant-numeric:tabular-nums; font-weight:650; color:var(--blue-dark) }
+.learn-entry { display:block; min-width:0 }
+.learn-entry > strong { font-size:1rem; font-weight:720 }
+.learn-entry > span { display:block; color:#535a70; font-size:.94rem; line-height:1.55; margin-top:.22rem }
+.learn-static > .learn-article { margin:2.5rem auto 0; padding:1.3rem 0 0; border-top:1px solid var(--line); scroll-margin-top:1rem }
+.learn-lab-name { color:var(--blue-dark); font-weight:650 }
+@media (max-width:760px) {
+  .learn-catalogue { grid-template-columns:1fr }
+  .learn-catalogue-head { padding-bottom:.95rem }
+  .learn-group a { padding:.62rem .5rem }
+}
+
+/* Keep lettering sharp while the surrounding article can grow on wide displays. */
+.learn-visual {
+  margin:1.35rem 0 1.6rem;
+  overflow:hidden;
+  border:1px solid #dbe0ef;
+  border-radius:.95rem;
+  background:#f3f4fc;
+}
+.learn-visual picture,.learn-visual img { display:block; width:100%; height:auto }
+.learn-visual picture { max-width:40rem; margin-inline:auto }
+.learn-visual figcaption { padding:.85rem 1.15rem 1rem; border-top:1px solid #dbe0ef; background:white }
+.learn-visual figcaption strong { display:block; color:#293660; font-size:1.06rem; line-height:1.55 }
+.learn-visual figcaption p { margin:.2rem 0 0; color:#46516c; font-size:1rem; line-height:1.65 }
+@media (max-width:480px) {
+  .learn-visual { margin:1.1rem 0 1.25rem }
+  .learn-visual picture { max-width:24rem }
+  .learn-visual figcaption { padding:.72rem .85rem .85rem }
+}

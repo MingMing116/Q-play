@@ -1,0 +1,54 @@
+/* Measurement console for the bakery's five-workload scheduling experiment. */
+.bk-observation {margin-top:1.1rem; scroll-margin-top:1rem; --bl-bg:#101f30; --bl-card:#192d42; --bl-edge:#3d5267; --bl-ink:#f3f8fc; --bl-muted:#c3d1dd; --bl-teal:#9ceadb; --bl-violet:#c8c0ff; background:radial-gradient(ellipse at 92% 0,#22354b 0,transparent 49%),var(--bl-bg); border:1px solid var(--bl-edge); border-radius:1.1rem; color:var(--bl-ink); padding:clamp(1rem,2.4vw,2.2rem); color-scheme:dark;}
+.bk-observation h2,.bk-observation h3 {margin:0; color:var(--bl-ink); line-height:1.26; letter-spacing:-.045em;}
+.bk-observation h2 {font-size:clamp(1.65rem,3vw,2.6rem); max-width:24em; text-wrap:balance;}
+.bk-observation h3 {font-size:clamp(1.05rem,1.45vw,1.32rem);}
+.bk-observation p {color:var(--bl-muted); line-height:1.65; margin:0; word-break:keep-all; overflow-wrap:anywhere;}
+.bk-observation .bl-eyebrow {font-size:.87rem; color:var(--bl-teal); letter-spacing:.01em; font-weight:730; margin:0 0 .5rem;}
+.bl-copy>p:last-child,.bl-lab-head .bl-intro {font-size:.98rem; margin-top:.65rem;max-width:52rem;}
+.bl-choices {margin-top:1.35rem; display:grid; gap:.6rem; grid-template-columns:repeat(3,minmax(0,1fr));}
+#bakery-page .bl-choices button {display:grid; align-content:center; align-items:center; padding:.88rem 2rem .88rem .95rem; min-height:74px; text-align:left; position:relative; color:var(--bl-ink);background:#1b3045;border:1px solid #53697f;border-radius:.65rem;}
+.bl-choices button::after {content:'›';position:absolute;right:.78rem;top:50%;transform:translateY(-50%);font:400 1.55rem/1 system-ui;color:var(--bl-teal);}
+.bl-choices button b {font-size:1.05rem;}
+.bl-choices small {display:block;color:var(--bl-muted);font-weight:480;font-size:.87rem;line-height:1.4;margin-top:.25rem;}
+#bakery-page .bl-choices button:hover,#bakery-page .bl-switch button:hover {border-color:var(--bl-teal);background:#244357;}
+.bl-lab-head {display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;}
+.bl-prediction {flex:0 0 auto;display:grid;justify-items:start;align-items:center;row-gap:.04rem;border-left:2px solid #8e81c7;padding-left:.85rem;}
+.bl-prediction>span {color:var(--bl-violet);font-size:.77rem;font-weight:690;}
+.bl-prediction>strong {font-size:.95rem;line-height:1.45;}
+#bakery-page .bl-prediction>button,#bakery-page .bl-read-head button {color:var(--bl-muted);background:transparent;border:0;border-radius:.16rem;text-decoration:underline;text-underline-offset:.2em;padding:.24rem 0;min-height:32px;line-height:1.3;font-size:.81rem;}
+.bl-modebar {margin:.95rem 0 .75rem;display:flex;flex-wrap:wrap;align-items:center;gap:.48rem .8rem;}
+.bl-modebar p {font-size:.9rem;max-width:43rem;}
+.bl-switch {display:inline-flex;gap:.3rem;background:#0c1825;padding:.26rem;border:1px solid var(--bl-edge);border-radius:.65rem;max-width:100%;}
+#bakery-page .bl-switch button {min-height:40px;border:1px solid transparent;border-radius:.4rem;background:transparent;color:var(--bl-muted);font-size:.94rem;line-height:1.3;padding:.4rem .8rem;}
+#bakery-page .bl-switch button[aria-pressed=true] {background:#d4f5ef;color:#173a38;border-color:var(--bl-teal);}
+.bl-work {display:grid;grid-template-columns:minmax(0,1.55fr) minmax(18rem,1fr);gap:.7rem .8rem;align-items:start;}
+.bk-paths-view {grid-column:1;grid-row:1 / span 2;}
+.bl-control-panel,.bl-results {grid-column:2;}
+.bk-paths-view {min-width:0;border-radius:.75rem;overflow:hidden;}
+.bl-instrument {min-width:0;background:var(--bl-card);border:1px solid var(--bl-edge);border-radius:.75rem;padding:clamp(.85rem,1.6vw,1.3rem);}
+.bl-instrument>p,.bl-finding p {font-size:.92rem;}
+.bl-instrument>h3+p {margin:.22rem 0 .62rem;}
+.bl-run {display:flex;gap:.45rem;}
+#bakery-page .bl-run button {border:1px solid var(--bl-teal);border-radius:.45rem;background:var(--bl-teal);color:#183437;min-height:42px;padding:.4rem .91rem;line-height:1.3;font-size:.96rem;}
+#bakery-page .bl-run button+button {background:#284a53;color:#dbfff5;}
+#bakery-page .bl-run button:hover {background:#dbfff5;color:#173a38;}
+.bl-instrument .bl-latest {border-left:2px solid #8dbeb6;background:#1a3345;padding:.47rem .58rem;margin:.66rem 0 0;color:#dceae9;font-size:.85rem;}
+.bl-read-head {display:flex;flex-wrap:wrap;gap:.3rem;justify-content:space-between;align-items:center;}
+#bakery-page .bl-read-head button:disabled {opacity:.48;}
+.bl-reads {width:100%;max-width:100%;border-collapse:collapse;line-height:1.4; margin:.3rem 0 .52rem;font-size:clamp(.73rem,.95vw,.92rem);font-variant-numeric:tabular-nums;}
+.bl-reads th,.bl-reads td {text-align:right;border-bottom:1px solid var(--bl-edge);padding:.5rem .12rem;}
+.bl-reads thead th {color:var(--bl-muted);font-weight:550;}
+.bl-reads th:first-child {text-align:left;}
+.bl-reads tbody th {width:31%;}
+.bl-reads tbody td:last-child {color:var(--bl-teal);}
+.bl-instrument [data-bl-invite] {font-size:.84rem;}
+.bl-finding {display:grid;grid-template-columns:minmax(11rem,.55fr) 1.6fr;gap:.75rem 1.35rem;margin-top:1.05rem;padding:1rem 0 0;border-top:1px solid var(--bl-edge);}
+.bl-finding>div>p+p {margin:.35rem 0;}
+.bl-finding a {display:inline-flex;align-items:center;min-height:34px;color:var(--bl-teal);text-underline-offset:.23em;font-size:.9rem;}
+#bakery-page .bk-observation [hidden] {display:none!important;}
+@container bk (max-width:860px) {.bl-work {grid-template-columns:minmax(0,1.36fr) minmax(16.3rem,1fr);} .bl-choices small {font-size:.81rem;}}
+@container bk (max-width:700px) {.bl-work {grid-template-columns:1fr;} .bl-lab-head {display:block;} .bl-prediction {display:flex;flex-wrap:wrap;gap:.2rem .6rem;margin-top:.6rem;} .bl-prediction>button {margin-left:.2rem;} .bl-finding {grid-template-columns:1fr;} .bl-reads {font-size:.92rem;}}
+@container bk (max-width:490px) {.bk-observation {padding:.85rem;scroll-margin-top:.5rem;} .bl-choices {grid-template-columns:1fr;margin-top:.86rem;} #bakery-page .bl-choices button {min-height:55px;padding:.5rem 2rem .55rem .75rem;} .bl-choices small {margin-top:.08rem;} .bl-modebar {margin-top:.55rem;} .bl-work {gap:.55rem;} .bl-finding {gap:.45rem;} .bl-reads {font-size:.81rem;} .bl-switch {width:100%;} #bakery-page .bl-switch button {flex:1;padding-inline:.3rem;} .bl-modebar p {font-size:.85rem;}}
+
+@container bk (max-width:700px) {.bl-control-panel,.bl-results,.bk-paths-view {grid-column:1;} .bl-control-panel {grid-row:1;} .bk-paths-view {grid-row:2;} .bl-results {grid-row:3;}}

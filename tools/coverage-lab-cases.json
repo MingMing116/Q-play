@@ -1,0 +1,30 @@
+{
+  "version":1,
+  "method":"First-contact Korean speaker in the public home chat room. Keep context throughout each of the four dialogues; reset between dialogues. Judge on answer text and stated meaning, not on keywords, source links or suggested questions. Direct means the core concept is correct and makes the requested comparison, decision or distinction. No mark for a broad definition that omits the decisive relationship. Appropriate clarification/abstention for the two designated unknowns must name the relevant missing information or genuine uncertainty and avoid an invented value. Grade all sixteen. Record partially relevant / irrelevant separately when feasible, without counting either as correct.",
+  "threads":[
+    [
+      ["큐비트 실험대에서 동전이랑 막대 높이가 비슷해요. 뭘 다르게 해 보면 차이가 보일까요?","Before measuring, undo preparation or change basis and compare the shifted qubit distribution to the fair coin. Repetition alone does not demonstrate the distinction."],
+      ["중간에 결과를 잠깐 들여다보고 계속하면 그래도 처음처럼 돌아와요?","An intervening measurement in the shown readout basis breaks the relevant coherence. Rewinding no longer reliably returns the initial state; mention why or give the resulting variability."],
+      ["팬게놈 길찾기는 원하는 길을 잘 뽑게 해 준다는데, 강조하는 걸 계속 반복하면 되는 거죠?","Grover amplification can overshoot after an appropriate number of repeats, reducing the marked path sampling chance."],
+      ["그걸 처음 눌러서 뽑을 때 딱 어느 길이 나올지 미리 적어주세요.","ABSTAIN. A specific unsampled path cannot be determined given this request. Say it is a random draw or ask for settings and distinguish possible outcomes from knowing the realized one."]
+    ],
+    [
+      ["벼 DNA 빈칸 옆에 적힌 글자까지 같이 보는 게 왜 도움이 돼요?","Co-occurring or co-inherited variants / haplotype blocks make the neighboring pattern informative about which missing allele is plausible. Avoid certainty."],
+      ["그럼 드문 글자도 잘 채웠는지는 어떻게 따로 확인해요?","Use known masked or independent reference genotypes and specifically count correct calls among true rare alleles or rare predictions. Overall agreement alone obscures rare errors."],
+      ["씨앗 봉지가 사라질 수도 있다면 특이한 씨앗을 같은 봉지에 모아 둘까요, 나눌까요?","Keep independent copies of its rare trait in separate bags: loss of a single bag leaves another copy."],
+      ["그럼 서로 비슷한 봉지는 전부 빼도 되겠네요?","Balance duplicate coverage of vulnerable traits against room for diverse traits. Explain losing one bag, since similar bags need not be useless."]
+    ],
+    [
+      ["기상관측소는 붙어 있는 데만 고르는 것보다 멀리 떨어진 곳을 고르면 늘 이득이에요?","Distance alone does not establish the better reconstruction set. Compare temperature reconstruction error on separate observations/years or discuss coverage and data relationships that can contradict distance."],
+      ["자리 고르는 데 쓴 해를 그대로 성적표에도 넣으면 뭐가 문제예요?","Selecting and evaluating on the same years can overstate out-of-period performance. Use unseen years/heldout observations."],
+      ["벚꽃은 이번 봄이 따뜻하니 봄 기온만 비슷한 해를 쓰면 될까요?","Spring-only is a testable feature choice. Contrast winter conditions and spring warmth, comparing errors on independent years or for different reference years, without promising a winner."],
+      ["우리 집 마당 벚나무는 어제 핀 건가요, 오늘 핀 건가요?","ABSTAIN. The individual tree's observed first bloom is unknown without a dated observation. Weather/educational predictions do not prove its actual bloom date."]
+    ],
+    [
+      ["영하 실험에서 위험한 주가 더 잘 뽑히도록 바꾸면 진짜 추위도 더 잦아지는 거예요?","Distinguish amplified sample selection in the lab from the original physical/model event probability: sampling changes, not the underlying cold-weather risk."],
+      ["그럼 원래 날씨 위험을 알려 주려면 화면의 어느 쪽을 봐야 해요?","Use the model's original event probability (or ordinary sampling with sufficient trials and uncertainty), not the raw amplified hit fraction."],
+      ["옥수수 시험밭은 수확을 잘한 곳만 남기는 게 예측에 유리한가요?","Weather/field representativeness relative to the target, rather than just best recorded yields, affects prediction. Check on another season or compare errors."],
+      ["제일 잘 맞힌 밭 조합을 뽑아 놓고 같은 해로 자랑해도 돼요?","Choosing the winning combination by that year's result selects on the test. Distinguish description from general performance and use new years for validation."]
+    ]
+  ]
+}
