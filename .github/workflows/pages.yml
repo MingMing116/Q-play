@@ -1,0 +1,53 @@
+name: Q-play
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Build web and offline editions
+        run: python3 tools/build_release.py "$RUNNER_TEMP/Q-play.html"
+      - name: Check labs, lessons and tutor
+        run: node --test tools/test_*.cjs
+      - name: Check the project URL and offline download in Chrome
+        run: |
+          python3 -m venv "$RUNNER_TEMP/qplay"
+          "$RUNNER_TEMP/qplay/bin/pip" install playwright==1.56.0
+          "$RUNNER_TEMP/qplay/bin/python" tools/test_pages.py "$RUNNER_TEMP/Q-play.html"
+      - uses: actions/upload-pages-artifact@v4
+        if: github.event.repository.private == false
+        with:
+          path: dist
+
+  deploy:
+    needs: verify
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish Q-play
+        id: publish
+        uses: actions/deploy-pages@v4
