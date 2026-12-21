@@ -39,7 +39,7 @@ def exercise(page, base):
     def click(selector):
         page.locator(selector).click()
 
-    lab("qubit", '[data-field="task"] h3')
+    lab("qubit", '[data-field="task"] > h3')
     for n in range(1, 5):
         click(f'[data-qb=count][data-value="{n}"]')
         click('[data-qb=read][data-value=direct]')
@@ -48,7 +48,7 @@ def exercise(page, base):
         assert "큐비트 100%" in read('[data-field="task"]')
         for _ in range(4):
             click('[data-qb=challenge]')
-            quantum = read('[data-field="challengeLog"]').split('· 큐비트 ')[1]
+            quantum = read('[data-field="challengeLog"]').split('· 큐비트 ')[1].split(' · ')[0]
             assert '(맞음)' in quantum and len(quantum.split(' ')[0]) == n
     click('[data-qb=mode][data-value=linked]')
     click('[data-qb=read][data-value=undo]')
